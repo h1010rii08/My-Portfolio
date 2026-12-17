@@ -45,10 +45,6 @@ Some of the projects showcased in my portfolio:
 - **Fitness Management System** – Java-based application
 - **Smart House System** – Java project
 
-## 📸 Portfolio Preview
-
-![Portfolio Screenshot](screenshots/portfolio.png)
-
 ## 📬 Connect With Me
 
 - GitHub: [My GitHub Profile](https://github.com/h1010rii08)
