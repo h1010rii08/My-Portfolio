@@ -9,7 +9,7 @@ This portfolio showcases my journey as an ICT undergraduate, including my techni
 
 ## 🌐 Live Portfolio
 
-[Visit My Portfolio](YOUR_PORTFOLIO_URL)
+[Visit My Portfolio](https://h1010rii08.github.io/My-Portfolio)
 
 ## 👨‍💻 About Me
 
@@ -51,8 +51,8 @@ Some of the projects showcased in my portfolio:
 
 ## 📬 Connect With Me
 
-- GitHub: [Your GitHub Profile](https://github.com/h1010rii08)
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/harindu-erandaka-218981369)
+- GitHub: [My GitHub Profile](https://github.com/h1010rii08)
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/harindu-erandaka-218981369)
 - Email: harinduerandaka1@gmail.com
 
 ---
